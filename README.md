@@ -8,5 +8,7 @@ A simple console calculator written in C.
 - Checks for invalid input
 
 ## How to run
+```
 gcc calculator.c -o calculator
 ./calculator
+```
